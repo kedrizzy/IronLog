@@ -1,29 +1,26 @@
-NEW BRANDING: Iron Monogram #01, black and gold in dark mode, warm ivory and gold in light mode. If the old Home Screen icon persists, export a JSON backup before removing the old shortcut, then add the updated site to Home Screen and restore the backup if needed.
+IRONLOG v1.1.0 | BLACK & GOLD
+Designed & Developed by A.A.K
 
-IRONLOG v3 — BLACK & GOLD EDITION
+UPDATE EXISTING GITHUB PAGES INSTALLATION (FREE)
+1. Open your current IronLog on your iPhone. Finish or pause an active workout; export all data from Profile > Export all data (.json). Save the JSON in Files, NOT in GitHub. If a Home Screen installation and Safari have separate records, back up each copy separately.
+2. Download and extract IronLog-v1.1.0-GitHub.zip in the iPhone Files app.
+3. Open the existing repository https://github.com/kedrizzy/IronLog in Safari. Sign in. Select Code, Add file > Upload files. If necessary request the desktop website. Or open https://github.com/kedrizzy/IronLog/upload/main (assuming main is the deployed branch).
+4. Upload all 11 extracted files directly into the repository root. Do not upload the ZIP or a containing folder. Existing files with the same names are replaced by the new versions. Commit changes to the branch currently used by GitHub Pages (normally main).
+5. In the repository Actions tab, verify the Pages build/deployment succeeds. If Pages has not been configured, Settings > Pages > Deploy from a branch > main > / (root) > Save.
+6. Open https://kedrizzy.github.io/IronLog/ online. Refresh, close and reopen the installed IronLog app while connected to the internet. Open Profile > About IronLog and verify Version 1.1.0. Do not remove the old Home Screen app or clear website data to force the update until your backups are safely exported. If the old version persists, try another online reload after the new service worker activates.
+7. Check your training history, plans, custom images and measurements. The update uses the same local storage key and backup schema; staying on the same origin and installation is important. Restore the saved JSON only if your existing records are missing (import replaces all data after confirmation).
 
-Back up your existing data using Profile > Export all data (.json) before updating. If you already host IronLog, replace the files in the same repository and keep the same website URL to retain local storage. Reopen the web app online so the new offline cache can install. If using a different URL or standalone file, import your saved JSON backup.
+NEW INSTALLATION
+Once Pages is live, open its URL in Safari, tap Share > Add to Home Screen > Open as Web App (if available) > Add. Initial online load is required for caching. No Apple developer membership or subscription required. Public GitHub hosts only app files, not your private records. Never commit your JSON backups.
 
-New: English, French, Afghan Dari; RTL layout; localized exercise search; visible kg/lb toggle; workout and custom plan deletion with confirmation. CSV exports use the selected weight unit; JSON stores canonical kilograms for compatibility.
+NEW CONTROLS
+Workout: Pause workout / Resume workout stops or starts elapsed workout time, independent of rest countdown. Closing while paused keeps that state. Closing while running continues elapsed wall-clock time.
+Weight: select KG/LB on each unchecked set; switching a draft unit converts the draft weight. Type the number printed on your machine. Completed sets are protected; uncheck to edit. Default unit for new sets is remembered per exercise. Global header unit remains the statistics/body-weight display preference. Previous backups contain normalized kg only, so original unit cannot be reconstructed; legacy completed sets show kg in the active workout and use selected display units in history. New set histories display original values.
+Rest: select Rest timer at the top, or Rest settings on the exercise. Select a preset or enter minutes/seconds, then Apply time to save it as the selected exercise's preferred duration (or general default). Start, Pause, Resume, Skip, Reset. Adjust remaining time or +/-15s during countdown; manual remaining-time adjustment does not change exercise preference. Completed sets automatically start the exercise preference. Supported range is 0 to 10 minutes. Sound requires browser audio permission/user interaction; vibration and background alerts depend on iOS/browser support and are not guaranteed.
+Search: fixed viewport-aware picker; result list scrolls separately. No autofocus on open. Actual iPhone keyboard verification is still required.
 
-IRONLOG — FREE BODYBUILDING TRACKER
+PACKAGE (11 files)
+index.html, apple-touch-icon.png, favicon.png, icon-192.png, icon-512.png, logo.svg, manifest.webmanifest, sw.js, README.txt, CHANGELOG.md, TEST-REPORT.md
 
-QUICK START (computer)
-Open index.html in a modern browser. The HTML contains the whole user interface and exercise library; storage support for local files varies. Hosting is recommended for reliable storage and installation.
-
-INSTALL ON IPHONE (free GitHub Pages)
-1. Extract the ZIP. Create a free GitHub account at https://github.com.
-2. Create a new PUBLIC repository called ironlog. Upload index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png, apple-touch-icon.png, favicon.png and logo.svg to the repository root. README.txt is optional. Do not upload any personal data or backup files.
-3. Repository Settings > Pages > Build and deployment > Deploy from a branch > main > / (root) > Save.
-4. GitHub will display your site URL once published. Open that HTTPS URL in Safari on your iPhone.
-5. Tap Share > Add to Home Screen. Turn on Open as Web App if offered, and tap Add.
-6. Open IronLog from the Home Screen and allow it to load online initially. It can then work offline once its assets have been cached.
-
-DATA
-All logs are stored in browser localStorage, not in the source repository or a server. Browser and installed app storage may be separate. Use Profile > Export all data (.json) and Import backup (.json) to move data. Import replaces all existing data after confirmation. CSV is an analysis export, not a restoration format. Keep regular backups in Files or another private location. Photos are resized to reduce storage usage, but browser storage remains limited. Clearing site data can delete training history.
-
-FEATURES
-167 exercises, 22 categories, custom photos and exercise descriptions, favorites, 7 editable-copy preset routines, custom plans, workouts with set/weight/reps/duration/notes, previous sets, rest timer, workout history and editing, strength graph, Epley 1RM estimates, body weight and waist entries, kg/lb conversion, light/dark mode, JSON backups and CSV export.
-
-LIMITATIONS
-No licensed exercise videos, exercise animation library, Apple/Google login, cloud syncing, native HealthKit integration, or background timer notifications. Muscle icons are simplified illustrative diagrams. Rest timer is intended for use while the app is open. The app has not been installed on a physical iPhone; test it before relying on it and keep backups.
+DATA SAFETY
+Existing JSON backups (schema version 1) remain importable. New backups also use version 1 with optional fields. Old set weights cannot recover original entered units. Data remains local to browser/installed app storage. Browser/site data can be cleared by users or operating systems; regularly export backups. No cloud synchronization. Physical iOS and live GitHub deployment were not tested in this environment.
