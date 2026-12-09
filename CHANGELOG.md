@@ -1,3 +1,22 @@
+# IronLog v1.2.2 — Image-free exercise views
+
+- Removed exercise thumbnails, reference photos, demonstration-search placeholders and external image requests from exercise lists, details, partner picker and workouts.
+- Existing personal exercise photos are retained in saved data and may still be managed in the exercise editor; they are hidden from normal training views.
+- App branding, icons, muscle-category diagrams, exercise library, workout features and storage format unchanged.
+- Bumped service worker cache version and removed old reference cache on activation.
+
+# IronLog v1.2.1 — Exercise reference correction
+
+- Removed 16 reused anime illustrations and category-based image assignment.
+- Added source photography from Free Exercise DB (https://github.com/yuhonas/free-exercise-db), matched by exact normalized exercise name or explicit equivalent-name alias only.
+- Shows two available source positions in details and one thumbnail in lists. No fuzzy match or generic movement image.
+- Where no matching photo is available, shows a clearly labeled placeholder and exercise-specific web search in details.
+- Keeps personal exercise photos. Edited equipment/category disables automatic source photos. Air Bike ambiguity excluded.
+- Source photos need internet on first view. Service worker attempts to cache fetched references for later offline use; cache availability varies.
+- No changes to exercise IDs, localStorage schema, logging, supersets, plans or user backup format.
+- Updated service worker version to 1.2.1.
+
+## Previous release
 # IronLog v1.2.0 — Black & Gold
 
 - Expanded built-in catalog from 167 to 284 exercises, with French and Afghan Dari names for 117 additions. Original exercise IDs, names and tracking types retained.
