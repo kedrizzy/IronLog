@@ -1,3 +1,13 @@
+# IronLog v1.2.0 — Black & Gold
+
+- Expanded built-in catalog from 167 to 284 exercises, with French and Afghan Dari names for 117 additions. Original exercise IDs, names and tracking types retained.
+- Added 16 generated anime-inspired movement-family illustrations, bundled in a single local WebP atlas. Artwork is shared across similar exercises, not an exact form demonstration for each movement. Personal photos override artwork.
+- Built-in exercise editing and restoration: custom overrides retain stable IDs and are exported with backups. Prevent tracking-type changes for exercises already used in plans or logs or active workouts.
+- Superset linking in plans and active sessions: choose any other unlinked exercise, group as A/B, move pair together in plans, unlink without deleting records, auto-unlink when removed.
+- Paired-set completion: progress by matching set number, jump to partner, rest only after both paired sets; extra unpaired sets rest normally. The last completed exercise provides the rest preference. Pairs survive refresh, saved workouts and repeat.
+- New UI strings localized for French and Dari; right-to-left preserved. Toasts no longer intercept taps.
+- Same localStorage key (`ironlog-v1`) and backup schema version 1 with optional fields. Service worker cache bumped to v1.2.0 and includes the art atlas. Existing logo, branding and developer credit retained.
+
 # IronLog v1.1.0 — 2026-12-08
 
 Incremental update of the supplied IronLog v3 Black & Gold source. The release label is v1.1.0 as requested; it is not a downgrade of the existing data format.
