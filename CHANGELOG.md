@@ -1,3 +1,14 @@
+# IronLog v1.3.0 — Workout-to-plan and drop sets
+
+- Save a completed workout as an editable plan immediately after Finish or from workout history. Preserve order, set counts, rep targets and intact superset pairs; historical weights and drop segments are not copied into the plan.
+- Optional per-set rep targets in the plan editor; starting a plan honors its rep targets rather than overriding them with prior performance.
+- Log multiple lighter drop segments within the same set, with independent kg/lb units, actual reps, target and remaining reps.
+- Rest starts after completing the parent set (or both superset partners). Volume, estimated strength, history, CSV and JSON account for segments without increasing ordinary set count.
+- Preserve legacy exercise IDs, localStorage key, JSON version, black/gold design, language support and image-free training views. Bump service worker cache to v1.3.0.
+
+## v1.2.3
+- Force fresh app-shell downloads and remove old IronLog caches; block obsolete artwork requests. No workout data changes.
+
 # IronLog v1.2.2 — Image-free exercise views
 
 - Removed exercise thumbnails, reference photos, demonstration-search placeholders and external image requests from exercise lists, details, partner picker and workouts.
