@@ -1,4 +1,4 @@
-const CACHE='ironlog-app-v1.3.0-gold';
+const CACHE='ironlog-app-v1.3.1-gold';
 const ASSETS=['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon.png','./logo.svg'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(ASSETS.map(a=>new Request(a,{cache:'reload'})));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k!==CACHE&&k.startsWith('ironlog'))await caches.delete(k);await self.clients.claim()})()));

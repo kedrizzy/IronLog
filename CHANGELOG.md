@@ -1,3 +1,9 @@
+# IronLog v1.3.1 — Personal workout photos
+
+- Display locally uploaded personal exercise photos beside exercise names during active workouts, including supersets. Tap to enlarge.
+- Supports custom exercises and edited built-in exercises; existing saved photos work automatically. No default images or external image requests.
+- No changes to workout logic, storage schema, branding or previous features. Cache version updated.
+
 # IronLog v1.3.0 — Workout-to-plan and drop sets
 
 - Save a completed workout as an editable plan immediately after Finish or from workout history. Preserve order, set counts, rep targets and intact superset pairs; historical weights and drop segments are not copied into the plan.
